@@ -1,0 +1,122 @@
+ <!------CSS----->
+  
+        *{
+          box-sizing: border-box;
+         }
+
+              /* Estilo de la pagina */
+
+        body {
+            font-family: Arial;
+            margin: 0;
+         }
+
+            /* Estilo de la pagina */
+
+        .header {
+          padding: 60px;
+          text-align: center;
+          background: rgb(15, 164, 15);
+          color: rgb(0, 0, 0);
+        }
+
+            /* Estilo de la barra de navegacion */
+
+        .navbar {
+          display: flex;
+          background-color: green;
+        }
+
+           /* Estilo de la barra de navegacion de los enlaces */
+
+        .navbar a {
+          color: rgb(0, 0, 0);
+          padding: 14px 20px;
+          text-decoration: none;
+          text-align: center;
+        }
+
+          /* cambiar color cuando paso mouse */
+
+        .navbar a:hover {
+          background-color: white;
+          color: rgb(22, 170, 45);
+        }
+
+        /* hover en las imagenes*/
+.imagen img {
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.imagen img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+           /* Contenedor de columna */
+        .row {
+          display: flex;
+          flex-wrap: wrap;
+        }
+
+  /* Boton de modo oscuro */
+   #modo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.dark {
+  background-color: #121212;
+  color: white;
+}
+.dark .navbar {
+  background-color: #333;
+}
+.dark .footer {
+  background-color: #111;
+}
+             /* Barra lateral */
+        .ok {
+          flex: 30%;
+          background-color: rgb(204, 175, 175);
+          padding: 20px;
+
+        }
+
+            /* Columna principal */
+        .main {
+          flex: 70%;
+          background-color: rgb(204, 175, 175);
+          padding: 20px;
+
+        }
+
+              /* Columna principal */
+
+        .imagen {
+          width: 100%;
+          padding: 20px; 
+
+        }
+                /* footer  */
+        .footer {
+            padding: 20px;
+            text-align: center;
+            background-color: rgb(29, 148, 29);
+            color: black;
+        }
+
+                  /*Dise;o web adaptable */
+         @media screen and (max-width: 700px) {
+            .row
+            .navbar {
+                flex-direction: column;
+            }
+        }     
